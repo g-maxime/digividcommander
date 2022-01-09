@@ -1,0 +1,18 @@
+This package was debianized by MediaArea.net SARL <info@mediaarea.net>.
+
+It was downloaded from <https://mipops.github.io/digividcommander>
+
+Upstream Author(s):
+
+    MIPoPS
+
+Copyright:
+
+    Copyright (c) MIPoPS. All Rights Reserved.
+
+License:
+
+    BSD-3-Clause
+
+The Debian packaging is licensed under the BSD-3-Clause license, see
+`/usr/share/common-licenses/BSD'.

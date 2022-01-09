@@ -1,0 +1,27 @@
+Source: sony9pin
+Section: utils
+Priority: optional
+Maintainer: Jerome Martinez <info@mediaarea.net>
+Rules-Requires-Root: no
+Build-Depends: debhelper (>= 12), qtbase5-dev, qtbase5-dev-tools, qt5-qmake, libqt5serialport5-dev
+Standards-Version: 4.6.2
+Homepage: https://mipops.github.io/digividcommander
+
+Package: sony9pin
+Section: utils
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Control Sony capture deck over serial interface
+ sony9pin is a command-line tool to control Sony capture decks over a serial
+ interface.
+
+Package: sony9pin-dbg
+Section: debug
+Architecture: any
+Priority: extra
+Depends: sony9pin (= ${binary:Version}), ${misc:Depends}
+Description: Control Sony capture deck over serial interface (debug symbols)
+ sony9pin is a command-line tool to control Sony capture decks over a serial
+ interface.
+ .
+ This package contains the debugging symbols.
